@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "name": "Verificar README y seguridad",
+  "description": "Al guardar componentes, páginas, servicios, package.json o README comprueba que no hay secretos ni datos reales y que el README sigue reflejando el estado real del proyecto.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/pages/**/*.tsx",
+      "src/components/**/*.tsx",
+      "src/services/**/*.ts",
+      "package.json",
+      "README.md"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Revisión de seguridad y documentación de Vida Única. 1) Busca en los ficheros modificados secretos o credenciales: API keys, tokens, URLs de servicios cloud, `fetch(` a dominios externos, contraseñas comparadas en texto plano (el PIN debe validarse solo con `verificarPin` de `src/services/cripto.ts`), `console.log` con datos personales y `dangerouslySetInnerHTML`. 2) Comprueba que cualquier NIF nuevo es sintético (patrón 0000000xL, G99999997, B99999997, X0000000T). 3) Si se ha añadido o cambiado una pantalla, ruta, script npm o dependencia, actualiza las secciones correspondientes de `README.md` (arranque, estructura, listas de comprobación de Accesibilidad WCAG 2.1 AA, Responsive y RGPD). 4) Responde con una lista: ✅ sin hallazgos o ❌ hallazgo + fichero:línea + corrección aplicada."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Auditoría WCAG + RGPD (manual)",
+  "description": "Lanza bajo demanda la skill auditor-accesibilidad-rgpd sobre todas las pantallas antes de una entrega o de la demo.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Aplica la skill `.kiro/skills/auditor-accesibilidad-rgpd.md` sobre `src/pages/` y `src/components/` y `src/styles/`. Genera el informe en `docs/auditoria-accesibilidad-rgpd.md` con el formato indicado en la skill y corrige directamente los hallazgos ❌ que requieran cambios de menos de 10 líneas."
+  }
+}

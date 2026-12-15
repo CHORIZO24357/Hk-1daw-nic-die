@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "name": "Tests de dominio fiscal",
+  "description": "Al guardar cualquier fichero de src/domain/ (NIF, IRPF, recurrencia, certificado Art. 24, Modelo 182, RGPD) ejecuta la batería de Vitest y corrige o crea tests para las reglas afectadas.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/domain/**/*.ts",
+      "data/datos_sinteticos.json"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Se ha modificado lógica de dominio fiscal o los datos sintéticos de Vida Única. 1) Ejecuta `npm test` en la raíz del proyecto. 2) Si algún test falla, identifica si el error está en el código o en el test contrastándolo con `.kiro/steering/normativa-fiscal-espana.md` (80 % primeros 250 €, 40 %/45 % exceso, recurrencia Total(N-2)>0 y Total(N-1)>=Total(N-2) y Total(N)>=Total(N-1), campos del art. 24 Ley 49/2002, formato CSV del Modelo 182) y corrige lo que esté mal. 3) Si la función modificada no tiene test que cubra el cambio, añade un caso en el `*.test.ts` correspondiente. 4) Responde con un resumen de una línea por fichero y el número de tests en verde."
+  }
+}

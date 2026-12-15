@@ -1,0 +1,750 @@
+{
+  "_aviso": "Datos 100 % ficticios para la demo del Hackathon Kiro AWS × Campus Digital FP. Los NIF tienen dígito de control válido pero no pertenecen a ninguna persona ni entidad real.",
+  "version": 1,
+  "entidad": {
+    "denominacion": "Asociación Vida Única",
+    "marca": "Vida Única",
+    "nif": "G99999997",
+    "domicilio": {
+      "direccion": "Calle Ejemplo Solidario, 12",
+      "codigoPostal": "50001",
+      "localidad": "Zaragoza",
+      "provincia": "Zaragoza"
+    },
+    "email": "contacto@vidaunica.example",
+    "telefono": "+34 900 000 000",
+    "mision": "Acompañamos a personas y familias en situación de vulnerabilidad ofreciendo apoyo integral, acceso a recursos básicos y redes comunitarias para que cada persona pueda construir un proyecto de vida digno.",
+    "destinoDonaciones": "Programas de acompañamiento integral a personas y familias en situación de vulnerabilidad: atención social, acceso a alimentación y recursos básicos, y creación de redes comunitarias de apoyo",
+    "logoDataUrl": null,
+    "logoAlt": "Logotipo de Vida Única: manos protegiendo un corazón con las iniciales VU",
+    "acogidaLey49": true,
+    "firmanteNombre": "María Ejemplo Ficticia",
+    "firmanteCargo": "Secretaria de la Junta Directiva"
+  },
+  "seguridad": {
+    "protegerPanel": true,
+    "sal": "vu-demo-2026",
+    "hashPin": "a28f6ac089389d74a8e8cfc7f174b5726cbcc5090e2c495aad605ca969c7e209"
+  },
+  "donantes": [
+    {
+      "id": "dnt-001",
+      "tipo": "fisica",
+      "nombre": "Lucía Martín Ejemplo",
+      "nif": "00000001R",
+      "domicilio": {
+        "direccion": "Calle Ficticia del Ebro, 1, 2.º B",
+        "codigoPostal": "50001",
+        "localidad": "Zaragoza",
+        "provincia": "Zaragoza"
+      },
+      "email": "lucia.martin@correo.example",
+      "fechaAlta": "2024-03-10",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2024-03-10T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    },
+    {
+      "id": "dnt-002",
+      "tipo": "fisica",
+      "nombre": "Jorge Pérez Ficticio",
+      "nif": "00000002W",
+      "domicilio": {
+        "direccion": "Gran Vía Demo, 22, 4.º A",
+        "codigoPostal": "28001",
+        "localidad": "Madrid",
+        "provincia": "Madrid"
+      },
+      "email": "jorge.perez@correo.example",
+      "fechaAlta": "2025-11-30",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2025-11-30T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    },
+    {
+      "id": "dnt-003",
+      "tipo": "fisica",
+      "nombre": "Ana Gómez Prueba",
+      "nif": "00000003A",
+      "domicilio": {
+        "direccion": "Passeig Imaginari, 5, 1.º 1.ª",
+        "codigoPostal": "08001",
+        "localidad": "Barcelona",
+        "provincia": "Barcelona"
+      },
+      "fechaAlta": "2026-06-01",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2026-06-01T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    },
+    {
+      "id": "dnt-004",
+      "tipo": "fisica",
+      "nombre": "Carmen Ruiz Demo",
+      "nif": "00000004G",
+      "domicilio": {
+        "direccion": "Avenida Simulada, 8, bajo",
+        "codigoPostal": "41001",
+        "localidad": "Sevilla",
+        "provincia": "Sevilla"
+      },
+      "email": "carmen.ruiz@correo.example",
+      "fechaAlta": "2024-07-05",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2024-07-05T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    },
+    {
+      "id": "dnt-005",
+      "tipo": "fisica",
+      "nombre": "Pablo Sanz Muestra",
+      "nif": "00000005M",
+      "domicilio": {
+        "direccion": "Calle Inventada, 15, 3.º C",
+        "codigoPostal": "46001",
+        "localidad": "Valencia",
+        "provincia": "Valencia/València"
+      },
+      "fechaAlta": "2024-04-22",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2024-04-22T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    },
+    {
+      "id": "dnt-006",
+      "tipo": "juridica",
+      "nombre": "Talleres Demo Horizonte S.L.",
+      "nif": "B99999997",
+      "domicilio": {
+        "direccion": "Polígono Ficticio Las Eras, nave 3",
+        "codigoPostal": "50001",
+        "localidad": "Zaragoza",
+        "provincia": "Zaragoza"
+      },
+      "email": "administracion@talleresdemo.example",
+      "fechaAlta": "2025-12-01",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2025-12-01T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    },
+    {
+      "id": "dnt-007",
+      "tipo": "fisica",
+      "nombre": "Amina El Idrissi Ficticia",
+      "nif": "X0000000T",
+      "domicilio": {
+        "direccion": "Calle Supuesta, 3, 5.º D",
+        "codigoPostal": "28001",
+        "localidad": "Madrid",
+        "provincia": "Madrid"
+      },
+      "email": "amina.elidrissi@correo.example",
+      "fechaAlta": "2026-03-01",
+      "consentimientos": [
+        {
+          "accion": "otorgado",
+          "version": "Política v1.0-2026",
+          "finalidad": "Gestión de donaciones, emisión de certificados fiscales y presentación del Modelo 182",
+          "fechaISO": "2026-03-01T10:00:00.000Z"
+        }
+      ],
+      "anonimizado": false
+    }
+  ],
+  "donaciones": [
+    {
+      "id": "don-001",
+      "donanteId": "dnt-001",
+      "fecha": "2024-03-10",
+      "importe": 150,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-SU945J"
+    },
+    {
+      "id": "don-038",
+      "donanteId": "dnt-005",
+      "fecha": "2024-04-22",
+      "importe": 400,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-ZQ6XRP"
+    },
+    {
+      "id": "don-008",
+      "donanteId": "dnt-004",
+      "fecha": "2024-07-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-3753BS"
+    },
+    {
+      "id": "don-009",
+      "donanteId": "dnt-004",
+      "fecha": "2024-08-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-2B6YV5"
+    },
+    {
+      "id": "don-010",
+      "donanteId": "dnt-004",
+      "fecha": "2024-09-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-GZ9PR2"
+    },
+    {
+      "id": "don-011",
+      "donanteId": "dnt-004",
+      "fecha": "2024-10-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-P3AKZ6"
+    },
+    {
+      "id": "don-012",
+      "donanteId": "dnt-004",
+      "fecha": "2024-11-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-V7BU3R"
+    },
+    {
+      "id": "don-013",
+      "donanteId": "dnt-004",
+      "fecha": "2024-12-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-525QWA"
+    },
+    {
+      "id": "don-037",
+      "donanteId": "dnt-004",
+      "fecha": "2024-12-20",
+      "importe": 30,
+      "formaPago": "tarjeta",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2024-RAD432"
+    },
+    {
+      "id": "don-014",
+      "donanteId": "dnt-004",
+      "fecha": "2025-01-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-TRDTUS"
+    },
+    {
+      "id": "don-015",
+      "donanteId": "dnt-004",
+      "fecha": "2025-02-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-BQZ9E4"
+    },
+    {
+      "id": "don-016",
+      "donanteId": "dnt-004",
+      "fecha": "2025-03-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-NK6TXN"
+    },
+    {
+      "id": "don-002",
+      "donanteId": "dnt-001",
+      "fecha": "2025-03-12",
+      "importe": 200,
+      "formaPago": "bizum",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-TABHE2"
+    },
+    {
+      "id": "don-017",
+      "donanteId": "dnt-004",
+      "fecha": "2025-04-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-3T735M"
+    },
+    {
+      "id": "don-039",
+      "donanteId": "dnt-005",
+      "fecha": "2025-04-20",
+      "importe": 150,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-CJJFBS"
+    },
+    {
+      "id": "don-018",
+      "donanteId": "dnt-004",
+      "fecha": "2025-05-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-ZV2N5M"
+    },
+    {
+      "id": "don-019",
+      "donanteId": "dnt-004",
+      "fecha": "2025-06-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-Q8AYC4"
+    },
+    {
+      "id": "don-020",
+      "donanteId": "dnt-004",
+      "fecha": "2025-07-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-UMF267"
+    },
+    {
+      "id": "don-021",
+      "donanteId": "dnt-004",
+      "fecha": "2025-08-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-KLDPSG"
+    },
+    {
+      "id": "don-022",
+      "donanteId": "dnt-004",
+      "fecha": "2025-09-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-G6SGM6"
+    },
+    {
+      "id": "don-023",
+      "donanteId": "dnt-004",
+      "fecha": "2025-10-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-UX55EV"
+    },
+    {
+      "id": "don-024",
+      "donanteId": "dnt-004",
+      "fecha": "2025-11-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-AFRV4W"
+    },
+    {
+      "id": "don-005",
+      "donanteId": "dnt-002",
+      "fecha": "2025-11-30",
+      "importe": 100,
+      "formaPago": "tarjeta",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-D8FX9R"
+    },
+    {
+      "id": "don-041",
+      "donanteId": "dnt-006",
+      "fecha": "2025-12-01",
+      "importe": 1000,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-DC4XJU"
+    },
+    {
+      "id": "don-025",
+      "donanteId": "dnt-004",
+      "fecha": "2025-12-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2025-4NJBL6"
+    },
+    {
+      "id": "don-026",
+      "donanteId": "dnt-004",
+      "fecha": "2026-01-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-BGRRUY"
+    },
+    {
+      "id": "don-027",
+      "donanteId": "dnt-004",
+      "fecha": "2026-02-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-UBSPY8"
+    },
+    {
+      "id": "don-003",
+      "donanteId": "dnt-001",
+      "fecha": "2026-02-14",
+      "importe": 150,
+      "formaPago": "tarjeta",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-D7FXWG"
+    },
+    {
+      "id": "don-044",
+      "donanteId": "dnt-007",
+      "fecha": "2026-03-01",
+      "importe": 20,
+      "formaPago": "tarjeta",
+      "modalidad": "periodica",
+      "periodicidad": "trimestral",
+      "cuotaId": "cuo-002",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-RZZGNW"
+    },
+    {
+      "id": "don-028",
+      "donanteId": "dnt-004",
+      "fecha": "2026-03-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-4EJK3S"
+    },
+    {
+      "id": "don-029",
+      "donanteId": "dnt-004",
+      "fecha": "2026-04-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-BVH6PY"
+    },
+    {
+      "id": "don-040",
+      "donanteId": "dnt-005",
+      "fecha": "2026-04-18",
+      "importe": 300,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-46GHRC"
+    },
+    {
+      "id": "don-030",
+      "donanteId": "dnt-004",
+      "fecha": "2026-05-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-K9BUYA"
+    },
+    {
+      "id": "don-006",
+      "donanteId": "dnt-002",
+      "fecha": "2026-05-08",
+      "importe": 500,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-QL9EJY"
+    },
+    {
+      "id": "don-007",
+      "donanteId": "dnt-003",
+      "fecha": "2026-06-01",
+      "importe": 100,
+      "formaPago": "bizum",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-T485BW"
+    },
+    {
+      "id": "don-045",
+      "donanteId": "dnt-007",
+      "fecha": "2026-06-01",
+      "importe": 20,
+      "formaPago": "tarjeta",
+      "modalidad": "periodica",
+      "periodicidad": "trimestral",
+      "cuotaId": "cuo-002",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-F2Y2WX"
+    },
+    {
+      "id": "don-031",
+      "donanteId": "dnt-004",
+      "fecha": "2026-06-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-6RQLPY"
+    },
+    {
+      "id": "don-042",
+      "donanteId": "dnt-006",
+      "fecha": "2026-06-15",
+      "importe": 750,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-4WTPEK"
+    },
+    {
+      "id": "don-032",
+      "donanteId": "dnt-004",
+      "fecha": "2026-07-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-YX4LD8"
+    },
+    {
+      "id": "don-033",
+      "donanteId": "dnt-004",
+      "fecha": "2026-08-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-FPPN8M"
+    },
+    {
+      "id": "don-046",
+      "donanteId": "dnt-007",
+      "fecha": "2026-09-01",
+      "importe": 20,
+      "formaPago": "tarjeta",
+      "modalidad": "periodica",
+      "periodicidad": "trimestral",
+      "cuotaId": "cuo-002",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-Q7LET8"
+    },
+    {
+      "id": "don-034",
+      "donanteId": "dnt-004",
+      "fecha": "2026-09-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-Q2M4Z3"
+    },
+    {
+      "id": "don-035",
+      "donanteId": "dnt-004",
+      "fecha": "2026-10-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-PBSYNV"
+    },
+    {
+      "id": "don-004",
+      "donanteId": "dnt-001",
+      "fecha": "2026-10-20",
+      "importe": 150,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-DRNG7L"
+    },
+    {
+      "id": "don-036",
+      "donanteId": "dnt-004",
+      "fecha": "2026-11-05",
+      "importe": 25,
+      "formaPago": "domiciliacion",
+      "modalidad": "periodica",
+      "periodicidad": "mensual",
+      "cuotaId": "cuo-001",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-X8ES6R"
+    },
+    {
+      "id": "don-043",
+      "donanteId": "dnt-006",
+      "fecha": "2026-11-30",
+      "importe": 750,
+      "formaPago": "transferencia",
+      "modalidad": "puntual",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-3JJ367"
+    },
+    {
+      "id": "don-047",
+      "donanteId": "dnt-007",
+      "fecha": "2026-12-01",
+      "importe": 20,
+      "formaPago": "tarjeta",
+      "modalidad": "periodica",
+      "periodicidad": "trimestral",
+      "cuotaId": "cuo-002",
+      "estado": "confirmada",
+      "codigoCertificado": "VU-2026-PUG37F"
+    }
+  ],
+  "cuotas": [
+    {
+      "id": "cuo-001",
+      "donanteId": "dnt-004",
+      "importe": 25,
+      "periodicidad": "mensual",
+      "formaPago": "domiciliacion",
+      "fechaInicio": "2024-07-05",
+      "proximaFecha": "2026-12-05",
+      "activa": true
+    },
+    {
+      "id": "cuo-002",
+      "donanteId": "dnt-007",
+      "importe": 20,
+      "periodicidad": "trimestral",
+      "formaPago": "tarjeta",
+      "fechaInicio": "2026-03-01",
+      "proximaFecha": "2027-03-01",
+      "activa": true
+    }
+  ]
+}

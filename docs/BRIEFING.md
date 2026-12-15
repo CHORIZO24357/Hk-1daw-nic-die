@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="images/aws-logo.png" alt="Logotipo de AWS" height="60">
+  <img src="../images/aws-logo.png" alt="Logotipo de AWS" height="60">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/cfp-logo.png" alt="Logotipo de Campus Digital FP" height="60">
+  <img src="../images/cfp-logo.png" alt="Logotipo de Campus Digital FP" height="60">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/apser-logo.png" alt="Logotipo de Apser" height="60">
+  <img src="../images/apser-logo.png" alt="Logotipo de Apser" height="60">
 </p>
 
 # Hackathon Kiro AWS × Campus Digital FP
@@ -109,3 +109,12 @@ La evaluación ponderada se aplica a cada participante o pareja finalista sobre 
 | **Presentación** | 15 % | Claridad del pitch, demo con datos realistas y respuestas al jurado. |
 
 *Regla del núcleo obligatorio: la funcionalidad se valora sobre el núcleo obligatorio (hasta el 80 % de su peso). Las mejoras y el desafío completan el 20 % restante. Si el núcleo no funciona, las mejoras no puntúan.*
+
+
+## Arranque
+
+- `npm install`: instala dependencias.
+- `npm run dev`: servidor local de desarrollo.
+- `npm run build`: comprobacion de tipos y build.
+- `npm test`: tests (vitest).
+- `npm run datos`: regenera `data/datos_sinteticos.json` con datos ficticios y NIF sinteticos.

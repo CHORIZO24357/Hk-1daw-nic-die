@@ -1,0 +1,51 @@
+/* Impresión del certificado (REQ-07.2): solo el documento, en blanco y negro, A4 */
+@page { size: A4; margin: 15mm; }
+
+@media print {
+  html, html.alto-contraste, html.lectura-facil, html.texto-grande { font-size: 11pt; background: #fff !important; }
+  body { background: #fff !important; color: #000 !important; line-height: 1.45; }
+
+  .no-imprimir,
+  .barra-a11y,
+  .cabecera,
+  .pie,
+  nav,
+  .saltar-contenido,
+  .region-avisos,
+  .gestion__barra,
+  .pagina__titulo,
+  .pagina__entradilla,
+  .indicador-pasos,
+  button,
+  dialog { display: none !important; }
+
+  main, .contenedor, .principal { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+
+  .certificado,
+  html.alto-contraste .certificado {
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .certificado * { color: #000 !important; background: transparent !important; }
+  .certificado__cabecera { border-bottom: 2pt solid #000 !important; }
+  .certificado .tabla th, .certificado .tabla td { border-bottom: 0.5pt solid #555 !important; padding: 4pt 6pt !important; }
+
+  /* La tabla se mantiene como tabla aunque la página sea estrecha */
+  .certificado .tabla-responsive { display: table !important; }
+  .certificado .tabla-responsive thead { display: table-header-group !important; position: static !important; width: auto !important; height: auto !important; clip: auto !important; }
+  .certificado .tabla-responsive tbody { display: table-row-group !important; }
+  .certificado .tabla-responsive tfoot { display: table-footer-group !important; }
+  .certificado .tabla-responsive tr { display: table-row !important; border: 0 !important; box-shadow: none !important; }
+  .certificado .tabla-responsive th, .certificado .tabla-responsive td { display: table-cell !important; width: auto !important; }
+  .certificado .tabla-responsive td::before, .certificado .tabla-responsive th::before { content: none !important; }
+
+  .certificado__firma { break-inside: avoid; }
+  .certificado__sello { border-color: #000 !important; }
+  .certificado .logo--imagen { background: #fff !important; padding: 0 !important; }
+  a { color: #000 !important; text-decoration: none !important; }
+}
